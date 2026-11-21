@@ -27,8 +27,8 @@ import { faker } from '@faker-js/faker';
 
 Cypress.Commands.add('login', (username, password) => {
 
-  cy.get('[name="login"]').type(username)
-  cy.get('[name="password"]').type(password)
+  cy.get('[name="login"]').type(username,{log:false})
+  cy.get('[name="password"]').type(password,{log:false})
   cy.get('.btn-success').click()
 
 })
@@ -40,11 +40,11 @@ Cypress.Commands.add('cadastro', (username, firstName, lastName, password, confi
   cy.get('[name="lastName"]').type(lastName);
 
   if (password !== undefined) {
-    cy.get('input#password').type(password)
+    cy.get('input#password').type(password, {log:false})
   }
 
   if (confirmPassword !== undefined) {
-    cy.get('[name="confirmPassword"]').type(confirmPassword)
+    cy.get('[name="confirmPassword"]').type(confirmPassword, {log:false})
   }
 
 })
