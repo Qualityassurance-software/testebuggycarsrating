@@ -30,6 +30,7 @@ Cypress.Commands.add('login', (username, password) => {
   cy.get('[name="login"]').type(username,{log:false})
   cy.get('[name="password"]').type(password,{log:false})
   cy.get('.btn-success').click()
+  cy.contains('Hi').should('be.visible')
 
 })
 
@@ -62,7 +63,27 @@ Cypress.Commands.add('usuarioFaker', () => {
   return cy.wrap(usuario);
 });
 
+Cypress.Commands.add('registrarYLogin', (usuario) => {
+  cy.cadastro(
+    usuario.username,
+    usuario.firstName,
+    usuario.lastName,
+    usuario.password,
+    usuario.confirmPassword
+  );
 
+  cy.get('.btn-default').click();
+  cy.contains('Registration is successful').should('be.visible');
+
+  cy.visit('/');
+  cy.login(usuario.username, usuario.password);
+});
+
+Cypress.Commands.add('abrirModelo', (modelo) => {
+  cy.get('.card a').first().click();
+  cy.wait('@getModels');
+  cy.contains(modelo).click();
+});
 
 
 
