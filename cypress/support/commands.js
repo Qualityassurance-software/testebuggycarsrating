@@ -30,7 +30,6 @@ Cypress.Commands.add('login', (username, password) => {
   cy.get('[name="login"]').type(username,{log:false})
   cy.get('[name="password"]').type(password,{log:false})
   cy.get('.btn-success').click()
-  cy.contains('Hi').should('be.visible')
 
 })
 

@@ -1,5 +1,4 @@
 /// <reference types="cypress"/>
-import { faker } from '@faker-js/faker';
 
 describe('funcionalidade: cadastro na pagina buggycarsrating', () => {
     beforeEach(() => {
@@ -36,7 +35,8 @@ describe('funcionalidade: cadastro na pagina buggycarsrating', () => {
 
     it('Nao deve permitir cadastro com usuario repetido', () => {
         cy.usuarioFaker().then((usuario) => {
-            cy.cadastro('g',
+            cy.cadastro(
+                usuario.username,
                 usuario.firstName,
                 usuario.lastName,
                 usuario.password,
@@ -45,11 +45,22 @@ describe('funcionalidade: cadastro na pagina buggycarsrating', () => {
             );
             cy.get('.btn-default').click();
             //Resultado esperado
-            cy.contains('UsernameExistsException: User already exists').should('be.visible');
-        });
+            cy.contains('Registration is successful').should('be.visible');
 
+            cy.visit('/register');
+
+            cy.cadastro(
+                usuario.username,
+                usuario.firstName,
+                usuario.lastName,
+                usuario.password,
+                usuario.confirmPassword,
+        );
+         cy.get('.btn-default').click();
+       cy.contains('UsernameExistsException: User already exists').should('be.visible');
     });
 
+});
     it('Nao deve permitir cadastro com senha invalida ', () => {
         cy.usuarioFaker().then((usuario) => {
             cy.cadastro(
@@ -94,4 +105,4 @@ describe('funcionalidade: cadastro na pagina buggycarsrating', () => {
 
        });
     });
-});
+    });
