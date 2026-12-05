@@ -26,7 +26,7 @@ JMeter
 
 ✅ Catálogo de veículos
 
-## Estrutura do Projeto
+Estrutura do Projeto
 teste-cypress-buggycarsrating/
 │
 ├── .github/
