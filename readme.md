@@ -26,7 +26,8 @@ JMeter
 
 ✅ Catálogo de veículos
 
-Estrutura do Projeto
+## Estrutura do Projeto
+```
 teste-cypress-buggycarsrating/
 │
 ├── .github/
@@ -41,7 +42,7 @@ teste-cypress-buggycarsrating/
 ├── package.json
 ├── cypress.config.js
 └── README.md
-
+```
 ## Documentação QA
 A documentação do projeto está disponível na pasta /docs:
 
