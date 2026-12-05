@@ -1,4 +1,8 @@
 ///<reference types="cypress"/>
+
+describe('selecionar modelos', () => {
+    
+});
 beforeEach(() => {
     cy.intercept('GET', '**/makes/**').as('getModels')
     cy.visit('/')
@@ -29,7 +33,7 @@ it('Deve seleccionar com sucesso modelo murcielago', () => {
     cy.contains('Murciélago').should('be.visible').click()
 
 });
-it.only('Deve seleccionar com sucesso modelo huracan', () => {
+it('Deve seleccionar com sucesso modelo huracan', () => {
     cy.get('.card a').first().click()
     cy.wait('@getModels')
     cy.get('.pull-xs-right').eq(1).contains('a', '»').click()

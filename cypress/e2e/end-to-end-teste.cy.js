@@ -18,7 +18,7 @@ describe('Cadastro, login, comentario', () => {
 
             cy.registrarYLogin(usuario);
 
-            cy.abrirModelo('AVENTADOR');
+            cy.abrirModelo();
 
             cy.get('#comment').type(comment);
             cy.get('.btn').click();

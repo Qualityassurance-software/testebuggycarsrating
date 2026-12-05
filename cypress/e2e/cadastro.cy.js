@@ -7,7 +7,6 @@ describe('funcionalidade: cadastro na pagina buggycarsrating', () => {
     });
 
     it('deve fazer cadastro com sucesso, usando JS', () => {
-
         let username = `teste${Date.now()}@marcos.com`
         cy.cadastro(username, 'Marcos', 'Gonzalez', 'Marcos123@Gonzalez', 'Marcos123@Gonzalez')
         cy.get('.btn-default').click();

@@ -81,7 +81,7 @@ Cypress.Commands.add('registrarYLogin', (usuario) => {
 Cypress.Commands.add('abrirModelo', (modelo) => {
   cy.get('.card a').first().click();
   cy.wait('@getModels');
-  cy.contains(modelo).click();
+  cy.contains('AVENTADOR').click();
 });
 
 
