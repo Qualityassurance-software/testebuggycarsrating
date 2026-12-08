@@ -52,3 +52,40 @@ Opcionalmente, permitir também a associação de um número de telefone para re
 ### Prioridade
 
 Alta
+
+## IMP-003 - Melhorar a experiência de navegação e conteúdo dos veículos
+
+### Evidência
+
+![Página Inicial](evidences/imp-003-navigation.png)
+
+### Situação Atual
+
+A plataforma apresenta informações limitadas sobre os veículos e não disponibiliza recursos que facilitem a navegação e a busca de modelos específicos.
+
+### Sugestão
+
+Implementar melhorias voltadas para a experiência do usuário, incluindo:
+
+- Ampliação da galeria de imagens dos veículos;
+- Inclusão de vídeos relacionados aos veículos;
+- Integração com plataformas externas como YouTube, Instagram e Facebook;
+- Implementação de um campo de busca para localizar rapidamente marcas e modelos;
+- Adição de filtros para facilitar a navegação no catálogo;
+- Melhoria da organização visual das páginas de veículos.
+
+### Problema
+
+À medida que o catálogo de veículos cresce, os usuários podem encontrar dificuldades para localizar modelos específicos e obter informações suficientes para realizar avaliações mais completas.
+
+### Benefício Esperado
+
+- Melhor experiência de navegação;
+- Maior facilidade para encontrar veículos específicos;
+- Aumento do engajamento dos usuários;
+- Acesso a mais conteúdo informativo sobre os modelos;
+- Melhor aproveitamento da plataforma.
+
+### Prioridade
+
+Média
