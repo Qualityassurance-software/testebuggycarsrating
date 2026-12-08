@@ -21,3 +21,34 @@ Os novos usuários compreenderão mais rapidamente o propósito da plataforma, r
 
 ### Prioridade
 Média
+
+## IMP-002 - Adicionar e-mail para recuperação de conta
+
+### Evidência
+
+![Tela de registro](evidences/imp-002-register.png)
+
+### Situação Atual
+
+O processo de cadastro solicita apenas um nome de usuário (Login) e senha. Não existe associação da conta a um endereço de e-mail ou número de telefone.
+
+### Problema
+
+Caso o usuário esqueça o nome de usuário ou a senha, não há um meio claro de recuperação de acesso à conta.
+
+### Sugestão
+
+Adicionar um campo obrigatório de e-mail durante o cadastro e implementar uma funcionalidade de recuperação de senha por e-mail.
+
+Opcionalmente, permitir também a associação de um número de telefone para recuperação adicional de conta.
+
+### Benefício Esperado
+
+- Facilitar a recuperação de acesso.
+- Melhorar a experiência do usuário.
+- Reduzir a perda de contas.
+- Aumentar a segurança e confiabilidade da plataforma.
+
+### Prioridade
+
+Alta
