@@ -89,3 +89,40 @@ Implementar melhorias voltadas para a experiência do usuário, incluindo:
 ### Prioridade
 
 Média
+
+## IMP-004 - Melhorar a identificação dos usuários nos comentários
+
+### Evidência
+
+![Página comentario](evidence/imp-004-user-profile-comentario.png)
+
+### Situação Atual
+
+Os comentários realizados pelos usuários apresentam poucas informações de identificação, tornando as interações mais genéricas e menos pessoais.
+
+### Problema
+
+Os usuários não conseguem identificar facilmente quem realizou determinado comentário ou avaliação, reduzindo o senso de comunidade e engajamento na plataforma.
+
+### Sugestão
+
+Permitir que os usuários personalizem seus perfis por meio de:
+
+- Foto de perfil;
+- Nome de exibição visível nos comentários;
+- Informações básicas do perfil;
+- Histórico de avaliações realizadas.
+
+Os comentários podem exibir a foto e o nome do usuário para facilitar a identificação dos autores.
+
+### Benefício Esperado
+
+- Maior credibilidade dos comentários;
+- Melhor experiência social na plataforma;
+- Aumento do engajamento dos usuários;
+- Maior sensação de comunidade e participação;
+- Facilita a identificação de usuários ativos e contribuidores frequentes.
+
+### Prioridade
+
+Média
