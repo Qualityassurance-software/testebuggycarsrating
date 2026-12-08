@@ -3,7 +3,7 @@
 ## IMP-001 - Melhorar a experiência da página inicial
 
 ### Evidência
-![Página Inicial](evidences/imp-001-homepage.png-homepage.png)
+![Página Inicial](evidences/imp-001-homepage.png)
 
 ### Situação Atual
 A página inicial apresenta apenas as opções de login e cadastro, sem explicar claramente o objetivo da aplicação.
