@@ -118,3 +118,46 @@ Melhor experiência de uso da plataforma; Maior qualidade e confiabilidade do co
 
 ### Prioridade
 Média.
+
+## IMP-006 - Adicionar identificadores para automação de 
+
+### Evidência
+
+![Página Inicial](evidences/imp-006-seletor.png)
+
+### Situação Atual
+
+Alguns cenários automatizados dependem da posição dos elementos na página (first(), eq()) ou de classes CSS que podem ser alteradas durante evoluções da interface.
+
+### Problema
+
+Alterações visuais ou estruturais da página podem causar falhas nos testes automatizados, aumentando o esforço de manutenção.
+
+### Sugestão
+
+Adicionar atributos dedicados para automação, por exemplo:
+
+<a data-testid="brand-lamborghini">
+<a data-testid="pagination-next">
+<a data-testid="model-huracan">
+ 
+permitindo seletores como:
+
+
+cy.get('[data-testid="brand-lamborghini"]').click()
+ 
+cy.get('[data-testid="pagination-next"]').click()
+ 
+cy.get('[data-testid="model-huracan"]').click()
+
+### Benefício Esperado
+
+Maior estabilidade dos testes automatizados;
+Menor dependência da estrutura visual da página;
+Redução do esforço de manutenção;
+Maior confiabilidade da suíte de testes.
+
+### Prioridade 
+
+Média
+
