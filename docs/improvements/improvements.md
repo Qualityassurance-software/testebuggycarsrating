@@ -90,39 +90,31 @@ Implementar melhorias voltadas para a experiência do usuário, incluindo:
 
 Média
 
-## IMP-004 - Melhorar a identificação dos usuários nos comentários
+## IMP-005 - Permitir a edição de comentários publicados
 
 ### Evidência
 
-![Página comentario](evidences/imp-004-user-profile-comentario.png)
+![Página Inicial](evidences/imp-005-editar-comentario.png)
 
 ### Situação Atual
 
-Os comentários realizados pelos usuários apresentam poucas informações de identificação, tornando as interações mais genéricas e menos pessoais.
+Atualmente, após publicar um comentário, o usuário não possui a opção de editá-lo. Qualquer erro de digitação, informação incorreta ou mudança de opinião não pode ser corrigida posteriormente.
 
 ### Problema
 
-Os usuários não conseguem identificar facilmente quem realizou determinado comentário ou avaliação, reduzindo o senso de comunidade e engajamento na plataforma.
+Os usuários ficam impossibilitados de atualizar ou corrigir seus comentários, o que pode resultar em informações desatualizadas, erros de escrita e uma experiência menos flexível na plataforma.
 
 ### Sugestão
 
-Permitir que os usuários personalizem seus perfis por meio de:
+Permitir que os usuários editem os comentários publicados por eles mesmos.
 
-- Foto de perfil;
-- Nome de exibição visível nos comentários;
-- Informações básicas do perfil;
-- Histórico de avaliações realizadas.
-
-Os comentários podem exibir a foto e o nome do usuário para facilitar a identificação dos autores.
+A funcionalidade pode disponibilizar uma opção de edição no comentário, permitindo corrigir erros, complementar informações ou atualizar a opinião sobre o veículo sem a necessidade de excluir e criar um novo comentário.
 
 ### Benefício Esperado
 
-- Maior credibilidade dos comentários;
-- Melhor experiência social na plataforma;
-- Aumento do engajamento dos usuários;
-- Maior sensação de comunidade e participação;
-- Facilita a identificação de usuários ativos e contribuidores frequentes.
+Maior flexibilidade para os usuários;
+Possibilidade de corrigir erros de digitação ou informação; Comentários mais precisos e atualizados;
+Melhor experiência de uso da plataforma; Maior qualidade e confiabilidade do conteúdo publicado.
 
 ### Prioridade
-
-Média
+Média.

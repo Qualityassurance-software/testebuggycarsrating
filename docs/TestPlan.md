@@ -63,7 +63,7 @@
 ├── Test Plan
 ├── Test Cases
 ├── Gherkin Scenarios
-├── Bug Reports
+├── improvements
 └── Test Summary
 
 ✅ Critério de Sucesso
