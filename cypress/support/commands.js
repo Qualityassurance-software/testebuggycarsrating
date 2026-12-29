@@ -78,10 +78,13 @@ Cypress.Commands.add('registrarYLogin', (usuario) => {
   cy.login(usuario.username, usuario.password);
 });
 
-Cypress.Commands.add('abrirModelo', (modelo) => {
-  cy.get('.card a').first().click();
-  cy.wait('@getModels');
-  cy.contains('AVENTADOR').click();
+Cypress.Commands.add('abrirModelo', (modelo = 'AVENTADOR') =>{
+
+  cy.get('.card a').first().should('be.visible').click();
+
+  cy.wait('@getModels').its('response.statusCode').should('eq', 200);
+
+  cy.contains(modelo).should('be.visible').click();
 });
 
 
